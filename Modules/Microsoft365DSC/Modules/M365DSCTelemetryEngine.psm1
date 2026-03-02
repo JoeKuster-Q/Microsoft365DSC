@@ -90,7 +90,7 @@ function Add-M365DSCTelemetryEvent
     $TelemetryEnabled = [System.Environment]::GetEnvironmentVariable('M365DSCTelemetryEnabled', `
             [System.EnvironmentVariableTarget]::Machine)
 
-    if ($null -eq $TelemetryEnabled -or $TelemetryEnabled -eq $true)
+    if ($TelemetryEnabled -eq 'True')
     {
         if ($Type -eq 'DriftEvaluation')
         {
